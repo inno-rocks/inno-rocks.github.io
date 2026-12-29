@@ -1,0 +1,66 @@
+.back { display: flex; align-items: center; gap: 8px; min-height: 44px; font-weight: 500; }
+.back span { font-size: 1.35em; }
+.back:hover { color: var(--orange-dark); }
+
+article {
+  width: min(88%, 1320px);
+  margin: clamp(40px, 6vw, 92px) auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-areas: "sample heading" "sample copy";
+  gap: 28px 6vw;
+  align-items: start;
+}
+.heading { grid-area: heading; }
+h1 { margin-top: 22px; font-size: clamp(3.6rem, 5.9vw, 5.5rem); letter-spacing: -.036em; line-height: 1.04; text-wrap: balance; }
+.copy { grid-area: copy; font-size: clamp(1.06rem, 1.28vw, 1.21rem); line-height: 1.65; letter-spacing: -.01em; }
+.copy p + p { margin-top: 1.15em; }
+.copy p:first-child { font-size: 1.16em; font-weight: 500; line-height: 1.48; letter-spacing: -.02em; }
+
+figure { grid-area: sample; position: sticky; top: 106px; }
+fieldset {
+  min-width: 0;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  align-items: center;
+  gap: 16px 6px;
+}
+legend { float: left; padding: 0; font-weight: 500; letter-spacing: -.02em; }
+.swatch { grid-area: 1 / 1 / 2 / -1; display: block; width: 100%; }
+.lettering { filter: drop-shadow(1px 3px 2px #000b); }
+input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+label {
+  padding: 0 16px;
+  line-height: 42px;
+  font-weight: 500;
+  font-size: .92rem;
+  border: 1px solid var(--line);
+  border-radius: 25px;
+  cursor: pointer;
+}
+label:hover { border-color: var(--ink); }
+input:checked + label { background: var(--ink); color: white; border-color: var(--ink); }
+input:focus-visible + label { outline: 3px solid var(--orange-dark); outline-offset: 3px; }
+.closed, #closed-g:checked ~ .swatch .g { display: none; }
+#closed-g:checked ~ .swatch .closed { display: inline; }
+
+@media (max-width: 960px) {
+  article { max-width: 650px; grid-template-columns: 1fr; grid-template-areas: "heading" "sample" "copy"; }
+  h1 { font-size: clamp(2.8rem, 10vw, 5rem); margin-top: 16px; }
+  figure { position: static; }
+}
+@media (max-width: 480px) {
+  .back, legend { font-size: .88rem; }
+  label { font-size: .83rem; padding-inline: 12px; }
+  nav { gap: 6px; }
+}
+@media (max-width: 370px) {
+  fieldset { grid-template-columns: 1fr 1fr; gap: 10px; text-align: center; }
+  legend { grid-column: 1 / -1; }
+}
+@media (max-height: 680px) {
+  figure { position: static; }
+}

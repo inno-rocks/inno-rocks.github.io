@@ -1,7 +1,7 @@
 title: "INNO ROCKS — Apparel Development & Production Partner"
 description: "INNO ROCKS LLC is a Taipei-based export OEM/ODM partner for brands: woven jackets, pants and shirts, hoodies and fleece, knitwear, jersey basics, activewear and team apparel, accessories and special techniques, with product development and managed production across Taiwan, China, Cambodia and Vietnam. MOQ typically starts around 300 pieces."
 lang: en
-url: "https://inno-rocks.github.io"
+url: "https://inno-rocks.com"
 baseurl: ""
 
 plugins:
@@ -13,6 +13,7 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - README.md
+  - AGENTS.md
   - CLAUDE.md
   - vendor
   - .claude
