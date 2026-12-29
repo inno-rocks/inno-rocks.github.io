@@ -34,7 +34,7 @@ about:
     - { dt: Location, dd: "Taipei, Taiwan" }
     - { dt: Business scope, dd: "Apparel & accessories OEM/ODM", sub: ["Product development · Custom manufacturing · International trade"] }
     - { dt: Clients, dd: International brands, sub: [Corporate clients and apparel programs] }
-    - { dt: Production network, dd: Taiwan · China · Cambodia · Vietnam, sub: [Managed production, coordinated from Taipei] }
+    - { dt: Production network, dd: Taiwan · China · Cambodia · Vietnam, sub: ["Managed production, coordinated from Taipei"] }
     - { dt: Core categories, dd: "Woven — jackets, pants & shirts", sub: ["Hoodies & fleece · Knitwear · Jersey basics<br>Activewear & team apparel · Accessories · Special techniques"] }
     - { dt: MOQ, dd: Typically from around 300 pieces, sub: ["Confirmed per style, colour and fabric"] }
 
