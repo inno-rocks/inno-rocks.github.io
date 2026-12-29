@@ -21,6 +21,10 @@ bundle exec jekyll serve   # or ./run.sh
 | Styles / inquiry-form script | `assets/style.css`, `assets/main.js` |
 | Hero photo | `assets/hero-development.webp` |
 
+## Inquiry delivery
+
+Set `formspree_id` in `_data/site.yml` to the public ID from the Formspree form URL (`https://formspree.io/f/ID`). Set it to `null` to keep the email and Instagram options without posting to Formspree. Keep the `[IRWEB01] INNO ROCKS website inquiry` subject prefix in sync with the Gmail forwarding filter. The addresses in `emails` control direct email links only.
+
 ## Deployment
 
 Pushing to `main` deploys automatically to GitHub Pages through

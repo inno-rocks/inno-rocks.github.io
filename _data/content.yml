@@ -124,16 +124,16 @@ process:
 
 inquiry:
   h2: What to send us
-  intro: Four items are enough for an initial review. Prepare your inquiry here, then send it to us by email or Instagram DM.
+  intro: Share what you know about these four items. You can send an inquiry even if some details are still open.
   send:
     - { title: The style, text: "What you want to develop or produce. Reference photos or a sample description are helpful." }
     - { title: Estimated quantity, text: "A rough quantity per style and colour is enough for the first discussion. MOQ typically starts around 300 pieces." }
     - { title: Tech pack status, text: "A finished tech pack, partial specifications, or no tech pack yet — each has a different starting point." }
     - { title: Fixed requirements, text: "Fabric, colours, decoration, labels, packaging or target market, where already decided." }
   tech_options:
-    - { value: "I have a finished tech pack I can share.", label: I have a finished tech pack }
-    - { value: "I have partial specifications / reference photos.", label: I have partial specifications or reference photos }
-    - { value: "I do not have a tech pack yet and need development support.", label: No tech pack yet — development support needed }
+    - { value: "I have a finished tech pack I can share.", label: Finished tech pack }
+    - { value: "I have partial specifications / reference photos.", label: Partial specs or photos }
+    - { value: "I do not have a tech pack yet and need development support.", label: No tech pack yet }
 
 faq:
   h2: Questions before production
@@ -159,7 +159,7 @@ contact:
   h2: Planning your next style
   dot: "?"
   copy: >-
-    Email us your inquiry, or send ‘START’ on Instagram, with your
+    Start an inquiry or send ‘START’ on Instagram with your
     style, estimated quantity and tech pack status. We will review it and
     advise on the next step.
   scope: "Export apparel & accessories OEM/ODM<br>Woven · Hoodies & fleece · Knitwear · Jersey basics · Activewear & team apparel · Accessories · Special techniques"

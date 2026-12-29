@@ -200,6 +200,13 @@ nav{min-height:76px;display:flex;align-items:center;justify-content:space-betwee
 .field :focus{border-color:var(--ink);outline:none;box-shadow:0 0 0 2px var(--orange)}
 .preview{min-height:126px;margin:24px 0 18px;padding:20px;background:var(--ink);color:#f2f2ec;font:400 .92rem/1.65 var(--mono);white-space:pre-wrap;word-break:break-word}
 .builder-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+.builder .pill.outline{color:var(--ink);border-color:var(--ink)}
+.builder .pill.outline:hover{background:var(--ink);color:white}
+.builder [type="submit"]{width:100%}
+.builder [type="submit"]:disabled{opacity:.65;cursor:default}
+#form-status:not(:empty){margin-top:14px;font-weight:500}
+#form-status[data-error]{color:var(--orange-dark)}
+.preview:empty{display:none}
 .builder .pill.orange:hover{background:var(--ink);color:#fff}
 .builder .copied{min-height:1.4em;margin-top:12px;font-weight:700;color:var(--orange-dark)}
 

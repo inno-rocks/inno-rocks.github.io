@@ -178,8 +178,8 @@ title: INNO ROCKS — Apparel Development & Production Partner
           <div class="routes">
             <div class="route">
               <p class="route-label">Formal inquiry</p>
-              <strong>Email us to start</strong>
-              <p>Prepare the inquiry form and send it by email with your tech pack or reference photos attached.</p>
+              <strong>Sending attachments?</strong>
+              <p>Email your tech pack or reference photos with your name and product details.</p>
               <p class="emails">{% for e in s.emails %}<a href="mailto:{{ e }}">{{ e }}</a>{% unless forloop.last %}<br>{% endunless %}{% endfor %}</p>
             </div>
             <div class="route">
@@ -191,23 +191,34 @@ title: INNO ROCKS — Apparel Development & Production Partner
         </div>
 
         <div class="builder" data-emails="{{ s.emails | join: ',' }}" data-ig="{{ s.instagram.handle }}">
-          <h3>Inquiry form</h3>
-          <p>Complete the fields to prepare your inquiry, then email it to us or copy it for Instagram DM. Nothing is submitted from this page.</p>
+          <h3 id="inquiry-title">Inquiry form</h3>
+          {% if s.formspree_id %}
+          <p>Send your inquiry to our team through Formspree. We need your email and product details to reply.</p>
+          <form id="inquiry-form" aria-labelledby="inquiry-title" method="post" action="https://formspree.io/f/{{ s.formspree_id | escape }}">
+            <input type="hidden" name="subject" value="[IRWEB01] INNO ROCKS website inquiry — {% raw %}{{ style }}{% endraw %}">
+          {% else %}
+          <p>Prepare your inquiry, then open it in your email app or copy it for Instagram DM.</p>
+          {% endif %}
           <div class="field-row">
-            <div class="field"><label for="f-name">Your name</label><input id="f-name" type="text" placeholder="Name" autocomplete="name"></div>
-            <div class="field"><label for="f-company">Company / brand</label><input id="f-company" type="text" placeholder="Company or brand" autocomplete="organization"></div>
+            <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" type="text" placeholder="Name" autocomplete="name"></div>
+            <div class="field"><label for="f-company">Company / brand</label><input id="f-company" name="company" type="text" placeholder="Company or brand" autocomplete="organization"></div>
           </div>
-          <div class="field"><label for="f-email">Your email</label><input id="f-email" type="email" placeholder="you@company.com" autocomplete="email"></div>
-          <div class="field"><label for="f-style">Style / product</label><input id="f-style" type="text" placeholder="e.g. Pullover hoodie, fleece" autocomplete="off"></div>
-          <div class="field"><label for="f-qty">Estimated quantity</label><input id="f-qty" type="text" placeholder="e.g. 500 pcs, 2 colourways" autocomplete="off"></div>
+          <div class="field"><label for="f-email">Your email{% if s.formspree_id %} (required){% endif %}</label><input id="f-email" name="email" type="email" placeholder="you@company.com" autocomplete="email"{% if s.formspree_id %} required{% endif %}></div>
+          <div class="field"><label for="f-style">Style / product{% if s.formspree_id %} (required){% endif %}</label><input id="f-style" name="style" type="text" placeholder="e.g. Pullover hoodie, fleece" autocomplete="off"{% if s.formspree_id %} required pattern=".*\S.*"{% endif %}></div>
+          <div class="field"><label for="f-qty">Estimated quantity</label><input id="f-qty" name="quantity" type="text" placeholder="e.g. 500 pcs, 2 colourways" autocomplete="off"></div>
           <div class="field">
             <label for="f-tech">Tech pack status</label>
-            <select id="f-tech">{% for o in c.inquiry.tech_options %}<option value="{{ o.value }}">{{ o.label }}</option>{% endfor %}</select>
+            <select id="f-tech" name="tech_pack"><option value="">Select status (optional)</option>{% for o in c.inquiry.tech_options %}<option value="{{ o.value }}">{{ o.label }}</option>{% endfor %}</select>
           </div>
-          <div class="field"><label for="f-notes">Fixed requirements</label><textarea id="f-notes" placeholder="Fabric, colours, decoration, labels, packaging, target market…"></textarea></div>
-          <div class="preview" id="preview" aria-live="polite"></div>
+          <div class="field"><label for="f-notes">Fixed requirements</label><textarea id="f-notes" name="message" placeholder="Fabric, colours, decoration, labels, packaging, target market…"></textarea></div>
+          {% if s.formspree_id %}
+            <button class="pill orange" type="submit">Send inquiry</button>
+            <p id="form-status" role="status"></p>
+          </form>
+          {% endif %}
+          <div class="preview" id="preview"></div>
           <div class="builder-actions">
-            <a class="pill orange" id="email-btn" href="mailto:{{ s.emails | join: ',' }}">Email this inquiry</a>
+            <a class="pill {% if s.formspree_id %}outline{% else %}orange{% endif %}" id="email-btn" href="mailto:{{ s.emails | join: ',' }}">Open email app</a>
             <button class="pill black" id="copy-btn" type="button">Copy inquiry for DM</button>
           </div>
           <p class="copied" id="copied" role="status"></p>
@@ -236,7 +247,7 @@ title: INNO ROCKS — Apparel Development & Production Partner
         <h2>{{ c.contact.h2 }}<span class="dot">{{ c.contact.dot }}</span></h2>
         <p class="contact-copy">{{ c.contact.copy }}</p>
         <div class="actions">
-          <a class="pill orange" href="#start">Prepare an email inquiry</a>
+          <a class="pill orange" href="#start">Start an inquiry</a>
           <a class="pill outline" href="{{ s.instagram.url }}" target="_blank" rel="noopener">DM ‘START’ on Instagram</a>
         </div>
       </div>
