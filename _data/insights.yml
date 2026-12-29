@@ -1,0 +1,63 @@
+# Articles shown in the Insights section. Add an entry to publish a new one.
+# `body` is Markdown: paragraphs, "#### heading", and "- **bold** — text" lists.
+- cat: 01 — Tech packs
+  title: What a tech pack needs before sampling starts
+  excerpt: A sample can only be as clear as the specification behind it. When key details are missing, the factory guesses — and every guess becomes another sample round. These are the details that prevent that.
+  cta: Send us your tech pack for review
+  body: |
+    A tech pack is the contract between your design intent and the production floor. It does not need to be long, but it does need to answer every question a pattern maker, sample machinist and QC inspector will ask — before they have to ask it.
+
+    #### The essentials
+
+    - **Front and back technical flats** — clean line drawings showing every seam, pocket, panel and stitch detail, not only a fashion sketch or a photo.
+    - **Measurements with tolerances** — points of measure for the base size, the grading rule for other sizes, and how much deviation is acceptable.
+    - **Fabric and trims** — composition, weight, construction and finish for the main fabric, plus lining, rib, drawcords, zips, buttons and thread where they matter.
+    - **Decoration specification** — artwork files, print or embroidery size in centimetres, exact placement measured from fixed reference points, and colour references.
+    - **Colourways, labels and packaging** — every colour combination per component, label type and position, hangtags, folding and polybag requirements.
+    - **Version and date** — one current version, clearly marked, so sampling and bulk never run from different documents.
+
+    #### What happens when details are missing
+
+    Missing information does not stop production — it moves the decision to whoever is holding the garment. A pocket position, a stitch type or a logo size gets decided on the floor, and the disagreement only surfaces when the sample arrives. Clarifying on paper is measured in minutes; clarifying through sample rounds is measured in weeks.
+
+    If your tech pack is partial — or does not exist yet — that is a workable starting point. Send what you have, and we will identify what still needs to be decided before sampling.
+
+- cat: 02 — Fabric
+  title: "Hoodie GSM: heavier is not always better"
+  excerpt: GSM is the first number most brands ask about for fleece — and the most misunderstood. Fabric weight matters, but it is only one part of how a hoodie feels, drapes and survives washing.
+  cta: Ask us about fleece options
+  body: |
+    GSM stands for grams per square metre: how much one square metre of the fabric weighs. For hoodies, many programs sit roughly between 300 and 400 GSM. Lighter fleece around 240–280 GSM suits layering pieces and warmer markets; heavier fleece above 400 GSM gives a structured, premium hand-feel — at a higher fabric cost and a longer drying time for the wearer.
+
+    #### What GSM does not tell you
+
+    - **Composition** — a cotton-rich fleece and a polyester-rich fleece at the same GSM feel different, pill differently and print differently.
+    - **Construction** — French terry, brushed-back fleece and double-face knits behave differently at identical weights.
+    - **Warmth** — insulation comes from trapped air in the brushed back and the garment’s fit, not from weight alone.
+    - **Stability** — shrinkage, twisting and colourfastness are decided by yarn, dyeing and finishing, and only show up after washing.
+
+    #### How to choose
+
+    Start from the end use: climate, season, layering and target price. Then judge the actual fabric, not the number — handle the swatch, check the brushed back, and wash-test the sample before approving bulk. A well-made 320 GSM fleece will outperform a poorly finished 400 GSM one in the customer’s second winter, which is where repeat orders come from.
+
+    Tell us the hand-feel and price point you are aiming for, and we will propose fabric options against them rather than quoting a GSM in isolation.
+
+- cat: 03 — Decoration
+  title: "Print placement: specify it from fixed points, not by eye"
+  excerpt: “Logo on the chest” is not a specification. Placement that looks right on a mockup can land in the middle of the torso on a real garment — unless it is measured from points that never move.
+  cta: Check your artwork placement with us
+  body: |
+    A chest print or embroidered logo belongs on the upper chest, in the zone the eye reads first. The common failure is placement judged from a flat mockup image, where proportions differ from a sewn garment on a body — the artwork drifts down toward the stomach, and nobody notices until the sample is worn.
+
+    #### Specify it so production cannot misread it
+
+    - **Measure from fixed reference points** — distance from centre front and from the neckline or shoulder seam, never from the hem, which changes with length.
+    - **State the artwork size in centimetres** — width and height of the finished print or embroidery, not a percentage of the mockup.
+    - **Decide fixed versus graded** — whether the artwork stays one size across the size run or scales with the garment, and check both the smallest and largest sizes.
+    - **Approve a physical strike-off** — a printed or embroidered sample on the actual fabric, checked for position, colour and hand-feel before bulk.
+
+    #### Why it is worth the precision
+
+    Decoration is usually the most visible part of the garment and the hardest to fix after production — a misplaced print cannot be unpicked like a seam. Ten minutes of measurement in the tech pack protects the entire bulk run.
+
+    Send us your artwork and the garment it belongs on, and we will confirm placement and size against the actual pattern before sampling.

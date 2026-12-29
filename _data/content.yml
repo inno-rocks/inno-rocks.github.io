@@ -1,0 +1,167 @@
+# All page copy lives here. Edit text here; layout is in index.html.
+hero:
+  eyebrow: INNO ROCKS LLC · Taipei, Taiwan
+  h1: Apparel development & production partner for brands
+  lede: >-
+    We are an export OEM/ODM partner for international brands and corporate
+    clients. From our Taipei team, we develop and manage production across
+    Taiwan, China, Cambodia and Vietnam — with outerwear and jackets
+    as our core strength, across a full cut-and-sew apparel range.
+  caption: Product development · Tech packs · Fabric & trims · Sampling
+  image_alt: "Photograph of a real garment development worktable in navy blue and orange: a printed tech pack sheet with front and back technical line drawings of a hoodie, real fabric swatches and thread spools, tailor's scissors and a measuring tape, folded navy, blue, white and orange garments, with a navy hoodie and blue, white and orange T-shirts hanging on a rack behind the desk."
+  facts: [Product development, OEM / ODM production, Production management, MOQ from around 300 pcs]
+
+about:
+  h2: Between your brand and production
+  lead: >-
+    INNO ROCKS LLC is a Taipei-based export OEM/ODM company for apparel and
+    accessories, working with international brands and corporate clients.
+  body:
+    - >-
+      Our Taipei team manages the work between a product idea and finished goods:
+      reviewing specifications, developing samples, coordinating production,
+      checking quality and preparing delivery. Production is managed through our
+      network across Taiwan, China, Cambodia and Vietnam, matched to each style’s
+      category, quantity and requirements.
+    - >-
+      We understand both export and domestic markets, so development decisions are
+      made with the end customer in mind — not only what a factory can sew.
+      Whether you arrive with a finished tech pack, a reference sample or an early
+      product concept, we first clarify what can be made, what still needs to be
+      decided, and what the next practical step is.
+  profile:
+    - { dt: Company, dd: INNO ROCKS LLC }
+    - { dt: Location, dd: "Taipei, Taiwan" }
+    - { dt: Business scope, dd: "Apparel & accessories OEM/ODM", sub: ["Product development · Custom manufacturing · International trade"] }
+    - { dt: Clients, dd: International brands, sub: [Corporate clients and apparel programs] }
+    - { dt: Production network, dd: Taiwan · China · Cambodia · Vietnam, sub: [Managed production, coordinated from Taipei] }
+    - { dt: Core categories, dd: "Woven — jackets, pants & shirts", sub: ["Hoodies & fleece · Knitwear · Jersey basics<br>Activewear & team apparel · Accessories · Special techniques"] }
+    - { dt: MOQ, dd: Typically from around 300 pieces, sub: ["Confirmed per style, colour and fabric"] }
+
+services:
+  h2: From specification to finished goods
+  intro: >-
+    Three connected services cover the path from development decisions to bulk
+    production and final inspection, across woven, fleece, knitwear, jersey,
+    activewear, team apparel and accessories.
+  items:
+    - title: Product development
+      text: We turn product direction into clear, producible specifications before bulk commitments are made.
+      list: [Tech pack and specification review, "Fabric, trim and decoration direction", "Proto, fit and pre-production sampling", Measurement and construction clarification]
+    - title: OEM / ODM production
+      text: Apparel and accessories produced to your specification, or developed with our support from an earlier stage.
+      list: [Custom apparel and accessory styles, Special techniques integrated into construction, "Labels, trims and packaging to specification", Corporate and team apparel programs]
+    - title: Production management & QC
+      text: We coordinate the production process against the approved sample and specification, through packing and delivery.
+      list: [Production coordination and follow-up, Checkpoint communication during bulk, Finished-goods quality inspection, Export packing and delivery coordination]
+
+categories:
+  h3: Jackets are our strength
+  intro: >-
+    Woven outerwear is where our development and production experience is
+    deepest. Around that core we run a full apparel program — fleece,
+    knitwear, jersey, activewear, team apparel and accessories — each
+    category developed against a tech pack, reference sample or photos, and
+    managed to the same standard.
+  moq: MOQ typically starts around 300 pieces, confirmed per style, colour and fabric.
+  items:
+    - { name: Woven, badge: Core strength, desc: "Jackets, pants and shirts engineered from the pattern up — shell, padded and softshell outerwear, structured bottoms and shirting with lining systems, functional trims and export-grade finishing. This is where our development depth shows." }
+    - { name: Hoodies & fleece, desc: "Heavyweight fleece, French terry and brushed-back programs with engineered hoods, rib systems and kangaroo pockets — built to hold their shape, colour and hand-feel wash after wash." }
+    - { name: Knitwear, desc: "Sweaters and knit tops across gauges and yarn blends, from fine-gauge layering pieces to chunky statement knits, with fully-fashioned detailing and controlled shrinkage." }
+    - { name: Jersey basics, desc: "T-shirts and polos in single jersey, piqué and interlock — the volume programs where consistency is everything: stable sizing, colourfast dyeing and clean finishing, run after run." }
+    - { name: Activewear & team apparel, desc: "Performance ranges in four-way stretch, moisture-management fabrics, and complete team and corporate programs — consistent colour standards, full size runs and replenishment planned from day one." }
+    - { name: Accessories, desc: "Caps, beanies, bags and soft accessories developed to match the apparel range — same colour story, same quality standard, one coordinated program instead of separate suppliers." }
+  techniques_text: >-
+    Where a style needs more than cut-and-sew, special techniques are integrated
+    into development from the first sample — specified, sampled and approved as
+    one construction, never added as an afterthought.
+  techniques: [All-over sublimation, Seam bonding, Laser cutting, Integrated print & embroidery, Functional finishes, Custom trims & hardware]
+
+why:
+  h2: Why not go direct to a factory
+  dot: "?"
+  intro:
+    - >-
+      A factory is set up to produce against the specification it receives. When
+      something is unclear or goes wrong, the factory cannot solve it for you
+      — it sends the question back and waits. The brand still has to make
+      sure the specification is complete, the sample is right, production stays
+      on standard, and problems are caught before shipment.
+    - >-
+      That is the work INNO ROCKS manages. We sit between your team and production,
+      so development decisions, factory communication and quality checks are handled
+      as one connected process — and problems are worked through with
+      production first, then reported to you with options.
+  quote: [Factories send problems back, We solve them first]
+  items:
+    - title: Tech pack and sampling control
+      text: Measurements, construction, fabric and decoration details are reviewed before sampling, drawing on export and domestic market experience. Open points are clarified early, when changes are still practical.
+      tags: [Specification review, Fit comments, Pre-production standard]
+    - title: Factory coordination
+      text: "Production requirements are translated into clear instructions and followed through the bulk process across our network in Taiwan, China, Cambodia and Vietnam, rather than leaving your team to manage each production conversation."
+      tags: [Production follow-up, Issue escalation, Schedule communication]
+    - title: Quality and delivery checks
+      text: Finished goods are checked against the approved standard before packing and delivery preparation, reducing the chance that problems are discovered only after arrival.
+      tags: [Quality inspection, Packing requirements, Delivery coordination]
+    - title: One point of contact, fast communication
+      text: "Development, production and delivery questions go through our Taipei team. We communicate directly and efficiently — including video calls to review samples and resolve issues in real time — so you receive consolidated updates and clear next steps instead of separate messages from every stage."
+      tags: [Single window, Video calls, Clear checkpoints]
+
+process:
+  h2: A clear path from inquiry to delivery
+  intro: Each style moves through defined checkpoints, so approval decisions are made before bulk production begins.
+  steps:
+    - { title: Inquiry, text: "Share the style, estimated quantity and current development status by email, inquiry form or DM. We confirm the appropriate next step." }
+    - { title: Tech pack review, text: "We review measurements, construction, materials and decoration details, and identify anything still unclear." }
+    - { title: Sampling, text: "Proto and fit samples are developed first, followed by a pre-production sample as the bulk standard." }
+    - { title: Production, text: "Bulk production is coordinated against the approved sample, specification and packing requirements." }
+    - { title: QC & delivery, text: "Finished goods are inspected, packed and prepared for delivery to the agreed destination." }
+  note_strong: MOQ typically starts around 300 pieces.
+  note: >-
+    The confirmed minimum, pricing and timing depend on the style, fabric,
+    colours, decoration and quantity, so we confirm them for each inquiry rather
+    than publishing one number that may not apply to your product.
+
+inquiry:
+  h2: What to send us
+  intro: Four items are enough for an initial review. Prepare your inquiry here, then send it to us by email or Instagram DM.
+  send:
+    - { title: The style, text: "What you want to develop or produce. Reference photos or a sample description are helpful." }
+    - { title: Estimated quantity, text: "A rough quantity per style and colour is enough for the first discussion. MOQ typically starts around 300 pieces." }
+    - { title: Tech pack status, text: "A finished tech pack, partial specifications, or no tech pack yet — each has a different starting point." }
+    - { title: Fixed requirements, text: "Fabric, colours, decoration, labels, packaging or target market, where already decided." }
+  tech_options:
+    - { value: "I have a finished tech pack I can share.", label: I have a finished tech pack }
+    - { value: "I have partial specifications / reference photos.", label: I have partial specifications or reference photos }
+    - { value: "I do not have a tech pack yet and need development support.", label: No tech pack yet — development support needed }
+
+faq:
+  h2: Questions before production
+  items:
+    - q: Why work with INNO ROCKS instead of going direct to a factory?
+      a: A factory produces against the instructions it receives. When something is unclear, it sends the problem back as a question and waits for your answer. INNO ROCKS manages the work around production — specification review, sampling decisions, factory coordination, quality checks and delivery preparation — and works through problems with production first, then reports to you with options. One accountable partner across the full process.
+    - q: I do not have a tech pack. Can we still start?
+      a: Yes. Send reference photos, describe a sample you want to develop from, or explain the product concept. We will identify what information is still needed before sampling and whether product development support is required.
+    - q: What is your minimum order quantity?
+      a: MOQ typically starts around 300 pieces. The confirmed minimum depends on the style, fabric, number of colours, decoration method and production requirements, so we confirm it for each inquiry. Share your estimated quantity and we will advise whether it is workable.
+    - q: How do I request a price?
+      a: Send the style, estimated quantity, fabric direction, colours, decoration requirements and tech pack status. Pricing follows the specification, so clearer information produces a more accurate quotation.
+    - q: Can you develop from a reference sample or photos?
+      a: We can review a reference garment or photos and advise on the development path. Measurements, fabric and construction details need to be clarified during sampling, and any expected differences should be agreed before bulk production.
+    - q: Where is production managed?
+      a: Our team is based in Taipei, and production is managed through our network across Taiwan, China, Cambodia and Vietnam. The production location for each style is matched to its category, quantity, fabric and delivery requirements, and confirmed with you during the inquiry.
+    - q: What product categories do you produce?
+      a: Woven — jackets, pants and shirts — is our core strength. We also produce hoodies and fleece, knitwear, jersey basics such as T-shirts and polos, activewear and team apparel, and accessories including caps and bags, with special techniques integrated into development where a style calls for them.
+    - q: Do you work with clients outside Taiwan?
+      a: Yes. Export orders are our core business, and we also understand domestic market requirements. Please include your target market and delivery destination in the first message so packing and delivery requirements can be considered early. Day-to-day communication is direct and efficient, including video calls for sample reviews.
+
+contact:
+  h2: Planning your next style
+  dot: "?"
+  copy: >-
+    Email us your inquiry, or send ‘START’ on Instagram, with your
+    style, estimated quantity and tech pack status. We will review it and
+    advise on the next step.
+  scope: "Export apparel & accessories OEM/ODM<br>Woven · Hoodies & fleece · Knitwear · Jersey basics · Activewear & team apparel · Accessories · Special techniques"
+  network: "Production network: Taiwan · China · Cambodia · Vietnam<br>MOQ typically from around 300 pieces"
+  footer: "Export OEM/ODM · Woven, fleece, knitwear, jersey, activewear, team apparel & accessories · Production across Taiwan, China, Cambodia & Vietnam"

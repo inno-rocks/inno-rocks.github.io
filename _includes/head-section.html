@@ -1,0 +1,5 @@
+<div class="section-head">
+  <p class="eyebrow">{{ include.eyebrow }}</p>
+  <h2>{{ include.h2 }}<span class="dot">{{ include.dot | default: "." }}</span></h2>
+  {% if include.p %}<p>{{ include.p }}</p>{% endif %}
+</div>

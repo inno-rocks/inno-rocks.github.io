@@ -1,0 +1,253 @@
+---
+layout: default
+title: INNO ROCKS — Apparel Development & Production Partner
+---
+{% assign c = site.data.content %}{% assign s = site.data.site %}
+<main id="top">
+
+  <!-- Hero -->
+  <div class="hero dark">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow">{{ c.hero.eyebrow }}</p>
+          <h1>{{ c.hero.h1 }}<span class="dot">.</span></h1>
+          <p class="lede">{{ c.hero.lede }}</p>
+          <div class="actions">
+            <a class="pill orange" href="#start">Start an inquiry</a>
+            <a class="pill outline" href="{{ s.instagram.url }}" target="_blank" rel="noopener">DM ‘START’</a>
+          </div>
+          <a class="under secondary-link" href="#process">See how it works</a>
+        </div>
+        <figure>
+          <img src="{{ '/assets/hero-development.webp' | relative_url }}" width="1968" height="1264" alt="{{ c.hero.image_alt }}">
+          <figcaption>{{ c.hero.caption }}</figcaption>
+        </figure>
+      </div>
+      <ul class="hero-facts" aria-label="Company services">
+        {% for f in c.hero.facts %}<li><span>0{{ forloop.index }}</span>{{ f }}</li>{% endfor %}
+      </ul>
+    </div>
+  </div>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <div class="about-copy">
+        <p class="eyebrow">About INNO ROCKS</p>
+        <h2>{{ c.about.h2 }}<span class="dot">.</span></h2>
+        <p class="lead">{{ c.about.lead }}</p>
+        {% for p in c.about.body %}<p>{{ p }}</p>{% endfor %}
+      </div>
+      <aside class="company-profile" aria-label="Company profile">
+        <p class="profile-title">Company profile</p>
+        <dl>
+          {% for r in c.about.profile %}
+          <div class="profile-row">
+            <dt>{{ r.dt }}</dt>
+            <dd>{{ r.dd }}{% for line in r.sub %}<span>{{ line }}</span>{% endfor %}</dd>
+          </div>
+          {% endfor %}
+          <div class="profile-row">
+            <dt>Inquiries</dt>
+            <dd>{% for e in s.emails %}{% if forloop.first %}<a href="mailto:{{ e }}">{{ e }}</a>{% else %}<span><a href="mailto:{{ e }}">{{ e }}</a></span>{% endif %}{% endfor %}<span>Instagram DM ‘START’ · {{ s.instagram.handle }}</span></dd>
+          </div>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <!-- What we do -->
+  <section id="services">
+    <div class="wrap">
+      {% include head-section.html eyebrow="What we do" h2=c.services.h2 p=c.services.intro %}
+      <div class="services">
+        {% for sv in c.services.items %}
+        <article class="service">
+          <p class="num">0{{ forloop.index }}</p>
+          <h3>{{ sv.title }}</h3>
+          <p>{{ sv.text }}</p>
+          <ul>{% for li in sv.list %}<li>{{ li }}</li>{% endfor %}</ul>
+        </article>
+        {% endfor %}
+      </div>
+
+      <div class="categories dark" id="categories">
+        <div class="categories-intro">
+          <p class="eyebrow">Product categories</p>
+          <h3>{{ c.categories.h3 }}<span class="dot">.</span></h3>
+          <p>{{ c.categories.intro }}</p>
+          <p class="moq"><strong>Minimum order</strong>{{ c.categories.moq }}</p>
+        </div>
+        <ul class="category-list">
+          {% for cat in c.categories.items %}
+          <li{% if forloop.first %} class="featured"{% endif %}>
+            <div class="cat-head"><span class="cat-num">0{{ forloop.index }}</span>{% if cat.badge %}<em>{{ cat.badge }}</em>{% endif %}</div>
+            <strong>{{ cat.name }}</strong><span class="desc">{{ cat.desc }}</span>
+          </li>
+          {% endfor %}
+        </ul>
+        <div class="capabilities">
+          <div>
+            <h4>Special techniques</h4>
+            <p>{{ c.categories.techniques_text }}</p>
+          </div>
+          <ul>{% for t in c.categories.techniques %}<li>{{ t }}</li>{% endfor %}</ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why us -->
+  <section class="why dark" id="why">
+    <div class="wrap why-grid">
+      <div class="why-intro">
+        <p class="eyebrow">Why brands work with us</p>
+        <h2>{{ c.why.h2 }}<span class="dot">{{ c.why.dot }}</span></h2>
+        {% for p in c.why.intro %}<p>{{ p }}</p>{% endfor %}
+        <p class="why-quote">{{ c.why.quote[0] }}<span>.</span> {{ c.why.quote[1] }}<span>.</span></p>
+      </div>
+      <div class="why-list">
+        {% for w in c.why.items %}
+        <article class="why-item">
+          <p class="num">0{{ forloop.index }}</p>
+          <div>
+            <h3>{{ w.title }}</h3>
+            <p>{{ w.text }}</p>
+            <ul>{% for t in w.tags %}<li>{{ t }}</li>{% endfor %}</ul>
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="process" id="process">
+    <div class="wrap">
+      {% include head-section.html eyebrow="How it works" h2=c.process.h2 p=c.process.intro %}
+      <ol class="steps">
+        {% for st in c.process.steps %}
+        <li class="step">
+          <p class="num">STEP 0{{ forloop.index }}</p>
+          <h3>{{ st.title }}</h3>
+          <p>{{ st.text }}</p>
+        </li>
+        {% endfor %}
+      </ol>
+      <p class="process-note"><strong>{{ c.process.note_strong }}</strong> {{ c.process.note }}</p>
+    </div>
+  </section>
+
+  <!-- Insights -->
+  <section id="insights">
+    <div class="wrap">
+      {% include head-section.html eyebrow="Insights" h2="Notes from the production floor" p="Practical guides on the decisions that shape a style before bulk production — the same topics we cover in our short videos, in full." %}
+      <div class="posts">
+        {% for post in site.data.insights %}
+        <article class="post">
+          <p class="post-meta"><span class="cat">{{ post.cat }}</span><span class="read">3 min read</span></p>
+          <div>
+            <h3>{{ post.title }}</h3>
+            <p class="excerpt">{{ post.excerpt }}</p>
+            <details>
+              <summary>Read the full article</summary>
+              <div class="post-body">
+                {{ post.body | markdownify }}
+                <a class="under" href="#start">{{ post.cta }}</a>
+              </div>
+            </details>
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <!-- Inquiry -->
+  <section class="inquiry" id="start">
+    <div class="wrap">
+      {% include head-section.html eyebrow="Inquiries" h2=c.inquiry.h2 p=c.inquiry.intro %}
+      <div class="inquiry-grid">
+        <div>
+          <ol class="send-list">
+            {% for it in c.inquiry.send %}
+            <li><span class="n">0{{ forloop.index }}</span><div><strong>{{ it.title }}</strong><span>{{ it.text }}</span></div></li>
+            {% endfor %}
+          </ol>
+          <div class="routes">
+            <div class="route">
+              <p class="route-label">Formal inquiry</p>
+              <strong>Email us to start</strong>
+              <p>Prepare the inquiry form and send it by email with your tech pack or reference photos attached.</p>
+              <p class="emails">{% for e in s.emails %}<a href="mailto:{{ e }}">{{ e }}</a>{% unless forloop.last %}<br>{% endunless %}{% endfor %}</p>
+            </div>
+            <div class="route">
+              <p class="route-label">Quick start</p>
+              <strong>DM ‘START’</strong>
+              <p>Message <a href="{{ s.instagram.url }}" target="_blank" rel="noopener">{{ s.instagram.handle }}</a> on Instagram to open the conversation.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="builder" data-emails="{{ s.emails | join: ',' }}" data-ig="{{ s.instagram.handle }}">
+          <h3>Inquiry form</h3>
+          <p>Complete the fields to prepare your inquiry, then email it to us or copy it for Instagram DM. Nothing is submitted from this page.</p>
+          <div class="field-row">
+            <div class="field"><label for="f-name">Your name</label><input id="f-name" type="text" placeholder="Name" autocomplete="name"></div>
+            <div class="field"><label for="f-company">Company / brand</label><input id="f-company" type="text" placeholder="Company or brand" autocomplete="organization"></div>
+          </div>
+          <div class="field"><label for="f-email">Your email</label><input id="f-email" type="email" placeholder="you@company.com" autocomplete="email"></div>
+          <div class="field"><label for="f-style">Style / product</label><input id="f-style" type="text" placeholder="e.g. Pullover hoodie, fleece" autocomplete="off"></div>
+          <div class="field"><label for="f-qty">Estimated quantity</label><input id="f-qty" type="text" placeholder="e.g. 500 pcs, 2 colourways" autocomplete="off"></div>
+          <div class="field">
+            <label for="f-tech">Tech pack status</label>
+            <select id="f-tech">{% for o in c.inquiry.tech_options %}<option value="{{ o.value }}">{{ o.label }}</option>{% endfor %}</select>
+          </div>
+          <div class="field"><label for="f-notes">Fixed requirements</label><textarea id="f-notes" placeholder="Fabric, colours, decoration, labels, packaging, target market…"></textarea></div>
+          <div class="preview" id="preview" aria-live="polite"></div>
+          <div class="builder-actions">
+            <a class="pill orange" id="email-btn" href="mailto:{{ s.emails | join: ',' }}">Email this inquiry</a>
+            <button class="pill black" id="copy-btn" type="button">Copy inquiry for DM</button>
+          </div>
+          <p class="copied" id="copied" role="status"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <div class="wrap">
+      {% include head-section.html eyebrow="FAQ" h2=c.faq.h2 %}
+      <div class="faq-list">
+        {% for f in c.faq.items %}
+        <details><summary>{{ f.q }}</summary><p class="answer">{{ f.a }}</p></details>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact dark" id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h2>{{ c.contact.h2 }}<span class="dot">{{ c.contact.dot }}</span></h2>
+        <p class="contact-copy">{{ c.contact.copy }}</p>
+        <div class="actions">
+          <a class="pill orange" href="#start">Prepare an email inquiry</a>
+          <a class="pill outline" href="{{ s.instagram.url }}" target="_blank" rel="noopener">DM ‘START’ on Instagram</a>
+        </div>
+      </div>
+      <aside class="contact-card" aria-label="Company contact information">
+        <p><strong>{{ s.company }}</strong></p>
+        <p>{{ s.address }}</p>
+        <p>{{ c.contact.scope }}</p>
+        <p>{{ c.contact.network }}</p>
+        <p class="handle">Email<br>{% for e in s.emails %}<a href="mailto:{{ e }}">{{ e }}</a><br>{% endfor %}<br>Instagram<br><strong>{{ s.instagram.handle }}</strong><br>DM ‘START’ · {{ s.instagram.tagline }}</p>
+      </aside>
+    </div>
+  </section>
+
+</main>
