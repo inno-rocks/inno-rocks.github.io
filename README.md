@@ -18,7 +18,8 @@ bundle exec jekyll serve   # or ./run.sh
 | Header menu | `_data/navigation.yml` |
 | Insights articles (Markdown) | `_data/insights.yml` |
 | Layout | `index.html`, `_layouts/default.html` |
-| Styles / inquiry-form script | `assets/style.css`, `assets/main.js` |
+| Styles, gallery and inquiry form | `assets/style.css`, `assets/main.js` |
+| Selected work and gallery photos | `work` in `_data/content.yml`, `assets/work/worlds-2022/` |
 | Hero photo | `assets/hero-development.webp` |
 
 ## Inquiry delivery

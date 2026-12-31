@@ -77,6 +77,40 @@ categories:
     one construction, never added as an afterthought.
   techniques: [All-over sublimation, Seam bonding, Laser cutting, Integrated print & embroidery, Functional finishes, Custom trims & hardware]
 
+work:
+  h2: Worlds 2022 collection
+  collection: Worlds 2022
+  case: >-
+    Eight years after our first Worlds collection, we helped Riot Games bring the
+    2022 line to life. As the championship traveled from Mexico City to San
+    Francisco, the same jacket had to work on camera, at the venue and online.
+  question: Developing a capsule or a single style?
+  note: >-
+    Send us your tech pack, reference sample or photos and we will confirm
+    what can be made and the next practical step.
+  items:
+    - name: Tall collar puffer
+      image: /assets/work/worlds-2022/tall-collar-puffer.webp
+      alt: Tall collar puffer jacket in beige, black and royal blue colour-blocked panels, with an oversized graphic across the chest, flap cargo pockets and a high stand collar with blue lining.
+    - name: Cropped half-zip jacket
+      image: /assets/work/worlds-2022/cropped-half-zip-jacket.webp
+      alt: Cropped half-zip jacket in royal blue, white and black colour-blocked panels, with graphic prints on both sleeves, a chest patch and an elasticated hem.
+    - name: Pullover hoodie
+      image: /assets/work/worlds-2022/pullover-hoodie.webp
+      alt: Pullover hoodie split between white and black panels with an oversized white 22 graphic on the chest, blue hood lining, side pockets and a drawcord hem.
+    - name: Padded vest
+      image: /assets/work/worlds-2022/padded-vest.webp
+      alt: Padded vest in royal blue, beige and white colour-blocked panels, with a stand collar, centre zip, chest zip pocket and a graphic panel on one side.
+    - name: Joggers
+      image: /assets/work/worlds-2022/joggers.webp
+      alt: Black tapered joggers with a beige elasticated waistband, graphic panels down both lower legs and mismatched blue and white rib cuffs.
+    - name: Throwover poncho
+      image: /assets/work/worlds-2022/throwover-poncho.webp
+      alt: Throwover poncho in black and beige oversized jacquard graphics, opening to a royal blue and white inner face with a repeating motif pattern.
+    - name: Surfer hat
+      image: /assets/work/worlds-2022/surfer-hat.webp
+      alt: Panelled surfer hat in royal blue, white and tan, with printed top panels, a contrast brim and a woven 22 patch label on the front.
+
 why:
   h2: Why not go direct to a factory
   dot: "?"

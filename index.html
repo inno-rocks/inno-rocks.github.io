@@ -98,6 +98,40 @@ title: INNO ROCKS — Apparel Development & Production Partner
     </div>
   </section>
 
+  <!-- Selected work -->
+  <section class="work" id="work" aria-label="Selected work">
+    <div class="wrap">
+      {% include head-section.html eyebrow="Selected work" h2=c.work.h2 %}
+      <p class="work-case">{{ c.work.case }}</p>
+
+      <figure class="work-stage">
+        {% for item in c.work.items %}
+        <img class="work-main-img" src="{{ item.image | relative_url }}" width="1170" height="1170"
+             alt="{{ item.alt | escape }}" loading="lazy"{% unless forloop.first %} hidden{% endunless %}>
+        {% endfor %}
+        <figcaption class="work-caption">
+          <span class="work-name" id="work-name" aria-live="polite">{{ c.work.items.first.name }}</span>
+          <span class="work-collection">{{ c.work.collection }}</span>
+        </figcaption>
+      </figure>
+
+      <p class="work-explore" id="work-explore-label">Explore the collection</p>
+      <div class="work-thumbs" role="group" aria-labelledby="work-explore-label">
+        {% for item in c.work.items %}
+        <button class="work-thumb" type="button" aria-pressed="{{ forloop.first }}"
+                aria-label="Show {{ item.name | escape }}" data-name="{{ item.name | escape }}">
+          <img src="{{ item.image | relative_url }}" width="1170" height="1170" loading="lazy" alt="">
+        </button>
+        {% endfor %}
+      </div>
+
+      <p class="work-note">
+        <strong>{{ c.work.question }}</strong> {{ c.work.note }}
+        <a href="#start">Start an inquiry</a>
+      </p>
+    </div>
+  </section>
+
   <!-- Why us -->
   <section class="why dark" id="why">
     <div class="wrap why-grid">

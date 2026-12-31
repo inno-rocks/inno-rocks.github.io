@@ -105,3 +105,47 @@
     else fallback();
   });
 })();
+
+// Selected work
+(function () {
+  var gallery = document.getElementById('work');
+  if (!gallery) return;
+  var stage = gallery.querySelector('.work-stage');
+  var images = gallery.querySelectorAll('.work-main-img');
+  var thumbs = gallery.querySelectorAll('.work-thumb');
+  var caption = gallery.querySelector('.work-name');
+  var current = 0;
+
+  function show(index) {
+    current = (index + thumbs.length) % thumbs.length;
+    thumbs.forEach(function (thumb, i) {
+      thumb.setAttribute('aria-pressed', i === current);
+      images[i].hidden = i !== current;
+    });
+    caption.textContent = thumbs[current].dataset.name;
+  }
+
+  thumbs.forEach(function (thumb, index) {
+    thumb.addEventListener('click', function () { show(index); });
+    thumb.addEventListener('keydown', function (event) {
+      var keys = { ArrowLeft: index - 1, ArrowRight: index + 1, Home: 0, End: thumbs.length - 1 };
+      if (!Object.hasOwn(keys, event.key)) return;
+      event.preventDefault();
+      show(keys[event.key]);
+      thumbs[current].focus();
+    });
+  });
+
+  // Leave vertical scrolling and pinch zoom to the browser.
+  var start;
+  stage.addEventListener('pointerdown', function (event) {
+    if (event.pointerType === 'touch') start = event.isPrimary ? event.clientX : null;
+  });
+  stage.addEventListener('pointercancel', function () { start = null; });
+  stage.addEventListener('pointerup', function (event) {
+    if (start == null || event.pointerType !== 'touch') return;
+    var distance = event.clientX - start;
+    if (Math.abs(distance) > 44) show(current + (distance < 0 ? 1 : -1));
+    start = null;
+  });
+})();

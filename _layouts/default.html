@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap">
-  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   {% seo %}
 </head>
 <body>
@@ -17,8 +17,10 @@
   <nav class="wrap" aria-label="Main">
     {% include logo.html w=38 h=23 %}
     <div class="links">
-      {% for n in site.data.navigation %}<a href="#{{ n.id }}">{{ n.label }}</a>{% endfor %}
-      <a class="pill black compact" href="#start">Start an inquiry</a>
+      {% for n in site.data.navigation %}
+      <a href="#{{ n.id }}">{% if n.short %}<span class="nav-full">{{ n.label }}</span><span class="nav-short">{{ n.short }}</span>{% else %}{{ n.label }}{% endif %}</a>
+      {% endfor %}
+      <a class="pill black compact" href="#start"><span class="nav-full">Start an inquiry</span><span class="nav-short">Inquire</span></a>
     </div>
   </nav>
 </header>
@@ -40,6 +42,6 @@
   </div>
 </footer>
 
-<script src="{{ '/assets/main.js' | relative_url }}"></script>
+<script src="{{ '/assets/main.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 </body>
 </html>

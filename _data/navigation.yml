@@ -1,6 +1,7 @@
 - { id: about, label: About }
 - { id: services, label: What we do }
 - { id: categories, label: Categories }
+- { id: work, label: Selected work, short: Work }
 - { id: why, label: Why us }
 - { id: process, label: How it works }
 - { id: insights, label: Insights }
